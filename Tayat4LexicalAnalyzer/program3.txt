@@ -1,0 +1,46 @@
+// Смешанная программа с корректными конструкциями и ошибками
+class Calculator {
+    int value;
+    
+    int getValue() {
+        return value;
+    }
+};
+
+int main() {
+    // Корректные объявления
+    int correctInt = 42;
+    double correctDouble = 3.14159;
+    bool correctBool = true;
+    
+    // Корректные вещественные числа
+    double a = .25;
+    double b = 0.75;
+    double c = 123.456;
+    
+    // Корректные операции
+    int result = correctInt * 2 + 10;
+    if (correctInt > 0 && correctBool == true) {
+        result = result - 5;
+    }
+    
+    // Ошибка: восьмеричное число
+    int error1 = 0777;
+    
+    // Корректное использование класса
+    Calculator calc;
+    calc.value = 100;
+    int val = calc.getValue();
+    
+    // Ошибка: некорректная вещественная константа
+    double error2 = 999.;
+    
+    // Корректная арифметика
+    double calculation = (a + b) * c / 2.0;
+    
+    // Ошибка: неожиданный символ
+    int x = 5;
+    x $ 10;
+    
+    return 0;
+}

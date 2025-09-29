@@ -1,0 +1,28 @@
+// Программа с различными ошибками
+class Test {
+    int field;
+};
+
+int main() {
+    // Ошибка: восьмеричное число
+    int error1 = 0123;
+    
+    // Ошибка: некорректная вещественная константа
+    double error2 = 123.;
+    double error3 = .;
+    
+    // Ошибка: слишком длинный идентификатор
+    int very_long_identifier_name_that_exceeds_maximum_length_and_should_cause_an_error_in_lexical_analyzer = 1;
+    
+    // Ошибка: неожиданный символ
+    int x = 5;
+    x @ 2;
+    int y = 10 # 3;
+    
+    // Ошибка: незакрытый комментарий
+    /* Это незакрытый комментарий
+    
+    int z = 20;
+    
+    return 0;
+}

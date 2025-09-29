@@ -1,0 +1,56 @@
+class MyClass {
+    int field1;
+    double field2;
+    
+    int method1() {
+        return 42;
+    }
+};
+
+int main() {
+    // Объявление переменных
+    int a = 10;
+    double b = 20.5;
+    bool flag = true;
+    
+    // Вещественные числа в разных форматах
+    double c = .123;
+    double d = 45.67;
+    double e = 3.14;
+    double f = 0.001;
+    double a = a + b * d - e / f;
+    // Булевы константы
+    bool t = true;
+    bool f = false;
+    
+    // Арифметические операции
+    int result = a + b * c - d / e % 5;
+  
+    // Операции сравнения
+    if (flag == true )
+    else if( a < b )
+    {
+        return 1;
+    } else if (a < b ) {
+        return 2;
+    } else if (a >= b) {
+        return 3;
+    } else if (a <= b) {
+        return 4;
+    }
+    // Обращение к полям класса
+    MyClass obj;
+    obj.field1 = 5;
+    obj.field2 = 10.5;
+    int x = obj.method1();
+    
+    // Составной оператор
+    {
+        int y = 100;
+        double z = 200.5;
+    }
+    /*
+    Многострочный коментарий
+    */
+    return 0;
+}
